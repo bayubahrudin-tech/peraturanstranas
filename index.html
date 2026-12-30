@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stranas Finder: Portal Pencarian Peraturan</title>
+    <meta
+      name="description"
+      content="Portal pencarian peraturan berbahasa Indonesia dengan indeks teks per halaman dan pasal, filter tema, serta penampil PDF asli dengan highlight."
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('stranas-theme');
+          if (saved === 'dark' || saved === 'light') {
+            document.documentElement.setAttribute('data-theme', saved);
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
